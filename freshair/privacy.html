@@ -58,7 +58,7 @@
   <main>
     <div class="card">
       <h1>Privacy Policy</h1>
-      <p class="meta">Nomodoro: Cute Focus Timer · Last updated: October 22, 2026</p>
+      <p class="meta">Nomodoro: Cute Focus Timer · Last updated: December 2, 2026</p>
 
       <p>
         Nomodoro (“the App”) is a calm focus / pomodoro-style timer for iPhone with
@@ -84,6 +84,9 @@
         <li>Focus task text, timer preferences, break lengths, and focus-round settings</li>
         <li>Completed focus session history for charts, streaks, and Friends progress</li>
         <li>Your custom slimes (shape, color, face, pattern) and slime squad settings</li>
+        <li>“Park a thought” notes you write during focus (short text, the task it was written in, and when), until you tick them off</li>
+        <li>Lock Screen wallpaper settings (background scene, daily line on/off) and, if you choose one, a resized copy of your wallpaper photo</li>
+        <li>Home critter settings (on/off and which critter)</li>
         <li>Mood check-ins you choose to record (mood and time), used for the mood charts</li>
         <li>Your focus mode (Strict, Whitelist or Loose) and, for Whitelist, the apps and websites you allow</li>
         <li>Focus hours settings: your time windows, days, and the apps and categories you chose to lock</li>
@@ -153,10 +156,19 @@
         your device. This check is not used on the App Store in China.
       </p>
 
-      <h2>9. Share card</h2>
+      <h2>9. Share card and Lock Screen wallpaper</h2>
       <p>
         “Show off today” creates an image of your day (focus time, sessions, mood, companion) on your
         device. It is only shared if you send it yourself through the system share sheet.
+      </p>
+
+      <p>
+        <strong>Lock Screen wallpaper.</strong> The App draws your week (calendar and jars) as an image on your
+        device. It only reaches your Lock Screen through a Shortcuts automation that you set up yourself:
+        the “Make Nomodoro wallpaper” action hands the image to Shortcuts, and Shortcuts sets it as your
+        wallpaper. If you pick your own photo as the background, it is chosen with the system photo
+        picker, so the App only receives that one photo (no access to your photo library); a resized copy
+        is kept in the App’s storage on your device and is never uploaded.
       </p>
 
       <h2>10. Usage analytics (Firebase Analytics)</h2>
@@ -164,7 +176,10 @@
         To learn which features help people focus and where the App is confusing, Nomodoro uses
         Google Firebase Analytics (provided by Google LLC). It records events such as finishing
         onboarding, starting, finishing or ending a focus session early (with the focus mode, timer
-        mode and minutes), changing the focus mode, turning on Focus hours, opening the Pro screen,
+        mode and minutes, and whether it was started in the App, from a widget or from the Live
+        Activity), changing the focus mode, turning on Focus hours, opening the Pro screen, making
+        the Lock Screen wallpaper (at most once a day, with the background scene), parking a note
+        (only how many are waiting), tapping or picking a Home critter,
         and the result of a purchase or restore (plan type, trial or not), plus whether you are on
         Free or Pro. Firebase also collects standard technical data: an app-instance identifier
         created by Firebase, device model, iOS and App version, language, and approximate country
@@ -173,7 +188,7 @@
       <ul>
         <li>We do not use the advertising identifier (IDFA) and the App does not track you across other companies’ apps or websites, so iOS does not show a tracking prompt.</li>
         <li>Analytics data is not linked to your name, email or Apple ID, and we do not use it for advertising.</li>
-        <li>It never includes your task text, profile name, mood notes, slimes, or anything about the apps you choose in Whitelist mode or Focus hours.</li>
+        <li>It never includes your task text, profile name, the text of your notes, your wallpaper photo, mood notes, slimes, or anything about the apps you choose in Whitelist mode or Focus hours.</li>
         <li>Analytics is processed by Google under the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy terms</a> and kept for a limited period set in Google Analytics.</li>
       </ul>
 
